@@ -1,0 +1,75 @@
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.browser {
+    background-color: white;
+    border: 2px solid #ccc;
+    width: 600px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    background-color: #ddd;
+    border-bottom: 1px solid #bbb;
+}
+
+.nav-buttons button {
+    margin-right: 5px;
+}
+
+.toolbar input {
+    flex: 1;
+    padding: 4px 8px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.top {
+    height: 50px;
+    margin-bottom: 30px;
+    border: 2px solid black;
+}
+
+.bottom {
+    display: flex;
+    gap: 10px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.left {
+    width: 100px;
+}
+
+.right {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.box {
+    border-radius: 3px;
+    height: 105px;
+    border: 2px solid black;
+}
+
+/* Warna-warna */
+.green { background-color: #8bc34a; }
+.yellow { background-color: #ffeb3b; }
+.orange { background-color: #ff5722; }
+.cyan { background-color: #4dd0e1; }
